@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>{{PAGE_TITLE}} | 茶葉研究所</title>
+  <link rel="stylesheet" href="../templates/card.css" />
+</head>
+<body class="preview-mode">
+  <div class="preview-toolbar">
+    <span>TEA RESEARCH LAB // 單頁圖卡預覽（1080 × 1350）</span>
+    <a href="index.html">← 返回圖卡總覽</a>
+  </div>
+
+  {{SLIDES_HTML}}
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const slideParam = params.get('slide');
+      const cards = Array.from(document.querySelectorAll('.card-canvas'));
+
+      if (slideParam !== null) {
+        document.body.classList.remove('preview-mode');
+        document.body.classList.add('screenshot-mode');
+        const targetIndex = Math.max(0, parseInt(slideParam, 10) - 1);
+        cards.forEach((card, idx) => {
+          if (idx !== targetIndex) {
+            card.style.display = 'none';
+          }
+        });
+      } else {
+        cards.forEach((card) => {
+          const body = card.querySelector('.card-body');
+          if (body && body.scrollHeight > body.clientHeight + 4) {
+            card.classList.add('is-overflow');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

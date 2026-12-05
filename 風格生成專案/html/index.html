@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>圖卡總覽 | 茶葉研究所 TEA RESEARCH LAB</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #081526;
+      color: #F5F7FA;
+      font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+      padding: 48px 40px 80px;
+    }
+    .wrap { max-width: 1280px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 1px solid rgba(255,255,255,0.16);
+      padding-bottom: 24px;
+      margin-bottom: 40px;
+    }
+    header h1 { font-size: 28px; letter-spacing: 0.14em; }
+    header p { color: rgba(255,255,255,0.6); font-size: 14px; letter-spacing: 0.1em; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .gallery-card {
+      text-decoration: none;
+      color: inherit;
+      background: #0D213A;
+      border: 1px solid rgba(255,255,255,0.14);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .gallery-card:hover { transform: translateY(-4px); border-color: #C29B59; }
+    .gallery-thumb {
+      aspect-ratio: 4 / 5;
+      background: #060E1A;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .gallery-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .no-img { height: 100%; display: flex; align-items: center; justify-content: center; color: #7E8FA3; }
+    .gallery-meta { padding: 18px 20px; }
+    .gallery-tag { font-size: 11px; letter-spacing: 0.16em; color: #C29B59; font-weight: 700; }
+    .gallery-meta h2 { font-size: 18px; margin: 8px 0 4px; }
+    .gallery-meta p { font-size: 13px; color: rgba(255,255,255,0.55); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>茶葉研究所｜圖卡產出總覽</h1>
+      </div>
+      <p>TEA RESEARCH LAB · CARD ARCHIVE</p>
+    </header>
+    <section class="grid">
+          <a class="gallery-card" href="01-closure-notice.html">
+      <div class="gallery-thumb"><img src="../png/01-closure-notice.png" alt="公休公告" /></div>
+      <div class="gallery-meta">
+        <span class="gallery-tag">NOTICE // 01 · NOTICE</span>
+        <h2>公休公告</h2>
+        <p>01-closure-notice.md (1 頁)</p>
+      </div>
+    </a>
+    <a class="gallery-card" href="02-new-arrival-oolong.html">
+      <div class="gallery-thumb"><img src="../png/02-new-arrival-oolong.png" alt="冷萃炭焙烏龍" /></div>
+      <div class="gallery-meta">
+        <span class="gallery-tag">NEW RELEASE // 02 · LAUNCH</span>
+        <h2>冷萃炭焙烏龍</h2>
+        <p>02-new-arrival-oolong.md (1 頁)</p>
+      </div>
+    </a>
+    <a class="gallery-card" href="03-classic-menu.html">
+      <div class="gallery-thumb"><img src="../png/03-classic-menu.png" alt="精選飲品菜單" /></div>
+      <div class="gallery-meta">
+        <span class="gallery-tag">MENU // 03 · MENU</span>
+        <h2>精選飲品菜單</h2>
+        <p>03-classic-menu.md (1 頁)</p>
+      </div>
+    </a>
+    <a class="gallery-card" href="04-autumn-promo.html">
+      <div class="gallery-thumb"><img src="../png/04-autumn-promo.png" alt="雙杯研究計畫" /></div>
+      <div class="gallery-meta">
+        <span class="gallery-tag">CAMPAIGN // 04 · PROMO</span>
+        <h2>雙杯研究計畫</h2>
+        <p>04-autumn-promo.md (1 頁)</p>
+      </div>
+    </a>
+    <a class="gallery-card" href="05-closure-delivery-notice.html">
+      <div class="gallery-thumb"><img src="../png/05-closure-delivery-notice.png" alt="公休與外送營業公告" /></div>
+      <div class="gallery-meta">
+        <span class="gallery-tag">NOTICE // 05 · NOTICE</span>
+        <h2>公休與外送營業公告</h2>
+        <p>05-closure-delivery-notice.md (1 頁)</p>
+      </div>
+    </a>
+
+    </section>
+  </div>
+</body>
+</html>

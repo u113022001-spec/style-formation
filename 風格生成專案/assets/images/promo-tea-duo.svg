@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <radialGradient id="promoGlow" cx="50%" cy="44%" r="62%">
+      <stop offset="0%" stop-color="#224670"/>
+      <stop offset="56%" stop-color="#0F2642"/>
+      <stop offset="100%" stop-color="#081526"/>
+    </radialGradient>
+    <radialGradient id="warmCenterHalo" cx="50%" cy="56%" r="42%">
+      <stop offset="0%" stop-color="#D9A85B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0D213A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="amberTea" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7C178"/>
+      <stop offset="55%" stop-color="#BD863B"/>
+      <stop offset="100%" stop-color="#7B4C18"/>
+    </linearGradient>
+    <linearGradient id="roastTea" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B77844"/>
+      <stop offset="55%" stop-color="#74421E"/>
+      <stop offset="100%" stop-color="#41200C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Navy Warm Studio Backdrop -->
+  <rect width="960" height="360" fill="url(#promoGlow)"/>
+  <rect width="960" height="360" fill="url(#warmCenterHalo)"/>
+
+  <!-- Subtle Editorial Circle Motif -->
+  <circle cx="480" cy="180" r="144" fill="none" stroke="rgba(229,186,115,0.16)" stroke-width="1"/>
+  <circle cx="480" cy="180" r="176" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+  <!-- Warm Slate Countertop -->
+  <rect x="0" y="286" width="960" height="74" fill="#09182B"/>
+  <line x1="120" y1="286" x2="840" y2="286" stroke="rgba(229,186,115,0.38)" stroke-width="1.2"/>
+
+  <!-- Soft Shadows -->
+  <ellipse cx="408" cy="287" rx="58" ry="7" fill="#040B14" fill-opacity="0.68"/>
+  <ellipse cx="552" cy="287" rx="58" ry="7" fill="#040B14" fill-opacity="0.68"/>
+
+  <!-- Bottle 1 (Golden Amber Oolong) -->
+  <g transform="translate(356, 66)">
+    <rect x="33" y="0" width="38" height="22" rx="5" fill="#172E4A" stroke="rgba(229,186,115,0.55)" stroke-width="1.2"/>
+    <path d="M35,22 L69,22 L88,54 L16,54 Z" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+    <rect x="16" y="54" width="72" height="166" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.36)" stroke-width="1.4"/>
+    <rect x="20" y="78" width="64" height="138" rx="9" fill="url(#amberTea)"/>
+    <!-- Warm Cream Minimalist Label -->
+    <rect x="20" y="132" width="64" height="44" fill="#F7F3EC" fill-opacity="0.94"/>
+    <text x="52" y="151" text-anchor="middle" fill="#0D213A" font-family="serif" font-size="11" font-weight="700" letter-spacing="1.5">青烏</text>
+    <text x="52" y="166" text-anchor="middle" fill="#8C6730" font-family="sans-serif" font-size="8" font-weight="700" letter-spacing="1.4">NO. 01</text>
+    <line x1="28" y1="64" x2="28" y2="208" stroke="rgba(255,255,255,0.28)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottle 2 (Deep Roasted Tea) -->
+  <g transform="translate(500, 66)">
+    <rect x="33" y="0" width="38" height="22" rx="5" fill="#172E4A" stroke="rgba(229,186,115,0.55)" stroke-width="1.2"/>
+    <path d="M35,22 L69,22 L88,54 L16,54 Z" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+    <rect x="16" y="54" width="72" height="166" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.36)" stroke-width="1.4"/>
+    <rect x="20" y="78" width="64" height="138" rx="9" fill="url(#roastTea)"/>
+    <!-- Warm Cream Minimalist Label -->
+    <rect x="20" y="132" width="64" height="44" fill="#F7F3EC" fill-opacity="0.94"/>
+    <text x="52" y="151" text-anchor="middle" fill="#0D213A" font-family="serif" font-size="11" font-weight="700" letter-spacing="1.5">炭焙</text>
+    <text x="52" y="166" text-anchor="middle" fill="#8C6730" font-family="sans-serif" font-size="8" font-weight="700" letter-spacing="1.4">NO. 02</text>
+    <line x1="28" y1="64" x2="28" y2="208" stroke="rgba(255,255,255,0.28)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

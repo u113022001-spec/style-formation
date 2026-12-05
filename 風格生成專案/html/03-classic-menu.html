@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>精選飲品菜單 | 茶葉研究所</title>
+  <link rel="stylesheet" href="../templates/card.css" />
+</head>
+<body class="preview-mode">
+  <div class="preview-toolbar">
+    <span>TEA RESEARCH LAB // 單頁圖卡預覽（1080 × 1350）</span>
+    <a href="index.html">← 返回圖卡總覽</a>
+  </div>
+
+    <article class="card-canvas theme-light layout-menu" data-slide="1">
+    <div class="overflow-alert">內容超出畫布高度，請精簡文字</div>
+    <header class="card-header">
+      <div class="brand-lockup">
+        <svg class="brand-mark" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="39" height="39" rx="9" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.7"/>
+  <path d="M13 29C13 18.5 19.5 12.5 29 12.5C29 22 22.5 29 13 29Z" stroke="#D4AC6A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M13 29L24 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
+        <div class="brand-text">
+          <span class="brand-zh">茶葉研究所</span>
+          <span class="brand-en">TEA RESEARCH LAB</span>
+        </div>
+      </div>
+      <div class="header-tag">MENU // 03</div>
+    </header>
+    <main class="card-body">
+      <div class="menu-hero-banner">
+  <div>
+    <div class="eyebrow-plain">SIGNATURE SELECTION</div>
+    <h1 class="serif-title-lg">精選飲品菜單</h1>
+  </div>
+  <p class="menu-hero-sub">單品萃取 &#183; 固定比例 &#183; 每日現泡</p>
+</div>
+<div class="menu-sections">
+  <div class="menu-section">
+<div class="menu-section-title"><span class="menu-section-name">01 / 單品純茶 SINGLE ORIGIN</span><span class="menu-section-tag">PRICE</span></div>
+<div class="menu-list"><div class="menu-row"><div class="menu-item-main"><span class="menu-item-name">高山冷萃青茶</span><span class="menu-pick">招牌推薦</span><span class="menu-item-note">清雅花香 &#183; 尾韻回甘</span></div><div class="menu-item-price">NT$ 50</div></div>
+<div class="menu-row"><div class="menu-item-main"><span class="menu-item-name">炭焙凍頂烏龍</span><span class="menu-pick">招牌推薦</span><span class="menu-item-note">深沉木質 &#183; 溫潤厚實</span></div><div class="menu-item-price">NT$ 55</div></div>
+<div class="menu-row"><div class="menu-item-main"><span class="menu-item-name">蜜香紅茶</span><span class="menu-item-note">台東小葉種 &#183; 天然蜜韻</span></div><div class="menu-item-price">NT$ 55</div></div>
+<div class="menu-row"><div class="menu-item-main"><span class="menu-item-name">實驗室四季春</span><span class="menu-item-note">青草茶韻 &#183; 爽口純淨</span></div><div class="menu-item-price">NT$ 45</div></div></div>
+</div>
+<div class="menu-section">
+<div class="menu-section-title"><span class="menu-section-name">02 / 鮮乳拿鐵 TEA LATTE</span><span class="menu-section-tag">PRICE</span></div>
+<div class="menu-list"><div class="menu-row"><div class="menu-item-main"><span class="menu-item-name">重焙烏龍拿鐵</span><span class="menu-pick">招牌推薦</span><span class="menu-item-note">光泉鮮乳 &#183; 濃厚茶感</span></div><div class="menu-item-price">NT$ 70</div></div>
+<div class="menu-row"><div class="menu-item-main"><span class="menu-item-name">莊園紅茶拿鐵</span><span class="menu-item-note">焦糖麥芽香氣</span></div><div class="menu-item-price">NT$ 65</div></div>
+<div class="menu-row"><div class="menu-item-main"><span class="menu-item-name">焙茶雙重奏</span><span class="menu-item-note">抹茶焙茶雙層比例</span></div><div class="menu-item-price">NT$ 80</div></div></div>
+</div>
+
+</div>
+<div class="menu-footnote">甜度：無糖 / 微糖(3分) / 半糖(5分) &#183; 冰塊：去冰 / 微冰 / 少冰 &#183; 自備環保杯現折 NT$ 5</div>
+    </main>
+    <footer class="card-footer">
+      <span>TEA RESEARCH LAB &#183; 每日 10:30 – 21:30</span>
+      <span class="footer-right">@tea.research.lab</span>
+    </footer>
+  </article>
+
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const slideParam = params.get('slide');
+      const cards = Array.from(document.querySelectorAll('.card-canvas'));
+
+      if (slideParam !== null) {
+        document.body.classList.remove('preview-mode');
+        document.body.classList.add('screenshot-mode');
+        const targetIndex = Math.max(0, parseInt(slideParam, 10) - 1);
+        cards.forEach((card, idx) => {
+          if (idx !== targetIndex) {
+            card.style.display = 'none';
+          }
+        });
+      } else {
+        cards.forEach((card) => {
+          const body = card.querySelector('.card-body');
+          if (body && body.scrollHeight > body.clientHeight + 4) {
+            card.classList.add('is-overflow');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

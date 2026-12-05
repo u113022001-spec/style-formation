@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>公休與外送營業公告 | 茶葉研究所</title>
+  <link rel="stylesheet" href="../templates/card.css" />
+</head>
+<body class="preview-mode">
+  <div class="preview-toolbar">
+    <span>TEA RESEARCH LAB // 單頁圖卡預覽（1080 × 1350）</span>
+    <a href="index.html">← 返回圖卡總覽</a>
+  </div>
+
+    <article class="card-canvas theme-dark layout-notice" data-slide="1">
+    <div class="overflow-alert">內容超出畫布高度，請精簡文字</div>
+    <header class="card-header">
+      <div class="brand-lockup">
+        <svg class="brand-mark" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="39" height="39" rx="9" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.7"/>
+  <path d="M13 29C13 18.5 19.5 12.5 29 12.5C29 22 22.5 29 13 29Z" stroke="#D4AC6A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M13 29L24 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
+        <div class="brand-text">
+          <span class="brand-zh">茶葉研究所</span>
+          <span class="brand-en">TEA RESEARCH LAB</span>
+        </div>
+      </div>
+      <div class="header-tag">NOTICE // 05</div>
+    </header>
+    <main class="card-body">
+      <div class="notice-poster-top">
+  <div class="eyebrow-pill">門市公休 &#183; 開放外送平台選購</div>
+  <div class="notice-headline-wrap">
+    <div class="notice-highlight">1/30 – 2/10 公休</div>
+    <div class="notice-lead-bar"><span class="notice-lead-accent"></span><p class="subtitle">2026/1/30 – 2/10 門市公休不開店，照常開放外送平台線上選購。</p></div>
+  </div>
+</div>
+<div class="editorial-divider">
+  <span class="editorial-divider-line"></span>
+  <span class="editorial-divider-mark">INFORMATION</span>
+  <span class="editorial-divider-line"></span>
+</div>
+<div class="editorial-panel">
+  <div class="editorial-panel-grid">
+    <div class="panel-cell"><div class="panel-cell-head"><span class="panel-index">01</span><span class="panel-label">公休與外送期間</span></div><div class="panel-content"><ul>
+<li>2026/1/30 – 2/10 門市不開店</li>
+<li>照常開放外送平台線上選購</li>
+</ul>
+</div></div>
+<div class="panel-cell"><div class="panel-cell-head"><span class="panel-index">02</span><span class="panel-label">期間營業時間調整</span></div><div class="panel-content"><ul>
+<li>改為 <strong>13:00 開店 &#183; 19:00 關店</strong></li>
+<li>（原為早上 10:00 開店）</li>
+</ul>
+</div></div>
+<div class="panel-cell panel-cell-full"><div class="panel-cell-head"><span class="panel-index">03</span><span class="panel-label">線上訂購提醒</span></div><div class="panel-content"><ul>
+<li>期間現場無對外營業，歡迎於 13:00 – 19:00 使用外送平台點餐。</li>
+</ul>
+</div></div>
+
+  </div>
+</div>
+    </main>
+    <footer class="card-footer">
+      <span>TEA RESEARCH LAB &#183; 期間外送 13:00 – 19:00</span>
+      <span class="footer-right">@tea.research.lab</span>
+    </footer>
+  </article>
+
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const slideParam = params.get('slide');
+      const cards = Array.from(document.querySelectorAll('.card-canvas'));
+
+      if (slideParam !== null) {
+        document.body.classList.remove('preview-mode');
+        document.body.classList.add('screenshot-mode');
+        const targetIndex = Math.max(0, parseInt(slideParam, 10) - 1);
+        cards.forEach((card, idx) => {
+          if (idx !== targetIndex) {
+            card.style.display = 'none';
+          }
+        });
+      } else {
+        cards.forEach((card) => {
+          const body = card.querySelector('.card-body');
+          if (body && body.scrollHeight > body.clientHeight + 4) {
+            card.classList.add('is-overflow');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
